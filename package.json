@@ -1,0 +1,16 @@
+{
+  "name": "canvas-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A ChatGPT-inspired chat and image generation workspace",
+  "scripts": {
+    "build": "node --check server.js && node --check public/app.js",
+    "test": "npm run build",
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "license": "MIT"
+}
